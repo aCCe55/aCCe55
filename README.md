@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**aCCe55/aCCe55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub! I'm **aCCe55**.  
+Here you can find my coding experiments feel free to take a look, including my [Website](https://acce55.de)!
 
-Here are some ideas to get you started:
+### My Setup
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Component | Hardware / OS |
+| :--- | :--- |
+| **OS** | CachyOS |
+| **CPU** | AMD Ryzen 5 5600 |
+| **GPU** | AMD Radeon RX 7700 XT |
+
+##
+
+[![CachyOS](https://img.shields.io/badge/CachyOS-039C7F?style=for-the-badge&logo=archlinux&logoColor=E9E9EA)](https://cachyos.org)
+[![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=E9E9EA)](https://nginx.org)
+[![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=E9E9EA)](https://www.debian.org)
